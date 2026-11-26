@@ -61,7 +61,7 @@ Each technique carries an honest maturity tag — **including whether current pr
 | T6 | Reconnaissance & Discovery | 2 |
 
 ### T1 — Physical-Layer Interference
-*Adversary perturbs qubits or readout through device physics. On current tunable-coupler hardware most return a statistical null; retained for completeness and for other/future hardware. Recent 2026 reports (arXiv:2611.07983; arXiv:2504.07875) show large but strongly device-dependent induced-outcome shifts on some current devices — QHTM holds the conservative tags pending methodology that isolates a true state flip from readout crosstalk, leakage and heating.*
+*Adversary perturbs qubits or readout through device physics. On current tunable-coupler hardware most return a statistical null; retained for completeness and for other/future hardware. Recent 2026 reports (arXiv:2611.07983, preprint; arXiv:2504.07875, peer-reviewed, IEEE HOST 2026, doi:10.1109/HOST68814.2026.11604631) show large but strongly device-dependent induced-outcome shifts on some current devices — QHTM holds the conservative tags pending methodology that isolates a true state flip from readout crosstalk, leakage and heating.*
 
 | ID | Technique | What it does | Maturity |
 |----|-----------|--------------|----------|
