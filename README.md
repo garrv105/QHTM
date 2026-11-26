@@ -67,7 +67,7 @@ Each technique carries an honest maturity tag — **including whether current pr
 |----|-----------|--------------|----------|
 | T1.1 | Idle crosstalk | Spectator-qubit disturbance from neighbouring idle qubits | ✓ |
 | T1.2 | Active gate crosstalk (incl. double-sided) | Aggressor gates corrupt a victim qubit (e.g., double-sided crosstalk, 2025) | ◆ / ✓ |
-| T1.3 | Induced-flip disturbance | Repeated, structured two-qubit gates on neighbouring qubits shift a victim (spectator) qubit's measurement outcomes without operating on it ("Quantum Rowhammer"-class: arXiv:2503.21650; Sci. Rep. 2026, doi:10.1038/s41598-026-70466-w). Device- and configuration-dependent across the processors tested (arXiv:2611.07983); the published reports do not isolate the underlying physical mechanism | ◆ / ✓ |
+| T1.3 | Induced-flip disturbance | Repeated, structured two-qubit gates on neighbouring qubits shift a victim (spectator) qubit's measurement outcomes without operating on it ("Quantum Rowhammer"-class: arXiv:2503.21650; Sci. Rep. 2026, doi:10.1038/s41598-026-70466-w). Device- and configuration-dependent: across the seven processors tested, reported peak shifts range from below 10% to above 50% (arXiv:2611.07983), hence the dual tag; the published reports do not isolate the underlying physical mechanism | ◆ / ✓ |
 | T1.4 | Readout / measurement crosstalk | Measurement of one qubit biases a neighbour's readout | ✓ |
 | T1.5 | Reset / state-residue leakage | Incomplete reset leaks prior-tenant/prior-job state on qubit reuse | ✓ |
 
