@@ -180,6 +180,8 @@
       <li><b>Toward a Quantum Information System Cybersecurity Taxonomy and Testbed.</b> B. Blakely, J. Chung, A. Poczatek, R. Syed, R. Kettimuthu. arXiv:2404.12465, 2024.</li>
       <li><b>Analysis of Crosstalk in NISQ Devices and Security Implications in Multi-Programming Regime.</b> A. Ash-Saki, M. Alam, S. Ghosh. ISLPED, 2020.</li>
       <li><b>Crosstalk-induced Side Channel Threats in Multi-Tenant NISQ Computers.</b> N. Choudhury, C. N. Mude, S. Das, P. C. Tikkireddi, S. Tannu, K. Basu. NDSS, 2025. arXiv:2412.10507.</li>
+      <li><b>Hacking quantum computers with row hammer attack.</b> F. Almaguer-Angeles, P. R. Dieguez, A. Shenoy H., M. Pawłowski. arXiv:2503.21650, 2025. <i>(T1.3 evidence; original preprint.)</i></li>
+      <li><b>Configuration dependent crosstalk amplification in superconducting quantum processors.</b> F. Almaguer-Angeles, P. Ruas-Dieguez, A. Shenoy Hejmadi, M. Pawłowski. Scientific Reports, 2026. doi:10.1038/s41598-026-70466-w. <i>(T1.3 evidence; peer-reviewed.)</i></li>
       <li><b>Crosstalk-Induced Row Hammer Attacks on Quantum Random Access Codes.</b> Almaguer-Angeles et al. arXiv:2611.07983, 2026. <i>(T1.3 evidence; maturity held pending confound isolation.)</i></li>
       <li><b>An End-to-End Threat Model for the Quantum-as-a-Service Pipeline.</b> B. Rahman, M. Haghparast, T. Mikkonen. arXiv:2608.05836, 2026. <i>(Complementary pipeline-level STRIDE model.)</i></li>
       <li><b>How wide must an eavesdropper be? Leakage of a toric-code logical bit to a strip and the Nishimori point.</b> K. Karagiannis. arXiv:2611.13174, 2026. <i>(T5.6 evidence; preprint; observer emulated on real-device readout.)</i></li>
@@ -208,7 +210,7 @@ const TACTICS = [
   { id:"T1", name:"Physical-Layer Interference", techs:[
     ["T1.1","Idle crosstalk",["Supp"],"Spectator-qubit disturbance from neighbouring idle qubits."],
     ["T1.2","Active gate crosstalk",["HW","Supp"],"Aggressor gates corrupt a victim qubit, including double-sided variants."],
-    ["T1.3","Induced-flip disturbance",["HW","Supp"],"Aggressor activity flips a victim state (“Quantum Rowhammer”-class)."],
+    ["T1.3","Induced-flip disturbance",["HW","Supp"],"Repeated, structured two-qubit gates on neighbouring qubits shift a victim qubit's measurement outcomes without operating on it (“Quantum Rowhammer”-class); device- and configuration-dependent, physical mechanism not isolated."],
     ["T1.4","Readout / measurement crosstalk",["Supp"],"Measurement of one qubit biases a neighbour's readout."],
     ["T1.5","Reset / state-residue leakage",["Supp"],"Incomplete reset leaks prior-tenant or prior-job state on qubit reuse."],
   ]},
