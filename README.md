@@ -147,4 +147,6 @@ Each technique carries an honest maturity tag — **including whether current pr
 
 QHTM builds on a growing body of published research on attacks against quantum hardware and on an earlier preliminary mapping of quantum attacks to generic weakness categories (B. Blakely, J. Chung, A. Poczatek, R. Syed & R. Kettimuthu, *Toward a Quantum Information System Cybersecurity Taxonomy and Testbed: Exploiting a Unique Opportunity for Early Impact*, arXiv:2404.12465, 2024). QHTM extends that direction with a named, versioned, hardware-grounded technique namespace. Complementary pipeline-level models of the quantum-cloud attack surface — e.g. Rahman, Haghparast & Mikkonen, *An End-to-End Threat Model for the Quantum-as-a-Service Pipeline* (arXiv:2608.05836, 2026), a six-stage STRIDE analysis — map into this namespace; QHTM supplies the named-technique granularity such narrative models leave open. References for individual techniques are maintained in the per-technique pages.
 
+The T1.3 description was corrected in November 2026 following correspondence with Fernando Almaguer-Angeles, a co-author of the cited work. This acknowledgement does not imply endorsement of QHTM or of any entry.
+
 *MITRE ATT&CK® is a registered trademark of The MITRE Corporation; QHTM is independent and not affiliated with or endorsed by MITRE.*
