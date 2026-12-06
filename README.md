@@ -105,7 +105,7 @@ Each technique carries an honest maturity tag — **including whether current pr
 | ID | Technique | What it does | Maturity |
 |----|-----------|--------------|----------|
 | T4.1 | Cross-tenant crosstalk corruption | A co-resident tenant corrupts a victim tenant's computation | ▲ |
-| T4.2 | Tenant state-residue / isolation break | Victim state leaks to a co-resident or subsequent tenant | ▲ |
+| T4.2 | Tenant state-residue / isolation break | Victim state leaks to a co-resident or subsequent tenant. Co-resident branch measured on hardware with emulated co-tenancy: an idle probe qubit across a region boundary picks up a phase that reveals a neighbouring idle qubit's 0/1 state through residual always-on coupling (about 0.43 bits per shot on one pair; median 75 shots for 99% confidence across 21 boundaries on one processor; smaller on a second). Victim and probe were in the same author-submitted circuits, with dynamical decoupling and twirling disabled (preprint, arXiv:2609.34411) | ▲ |
 | T4.3 | Temporal-tenant state-remanence / calibration degradation | On time-sliced tenancy, an aggressor leaves residual excitations, cryo-stage heating, or detuning drift degrading the next tenant's gate fidelity — no simultaneous co-residency needed | ○ |
 
 ### T5 — Covert Channels & Information Leakage

@@ -187,6 +187,7 @@
       <li><b>How wide must an eavesdropper be? Leakage of a toric-code logical bit to a strip and the Nishimori point.</b> K. Karagiannis. arXiv:2611.13174, 2026. <i>(T5.6 evidence; preprint; observer emulated on real-device readout.)</i></li>
       <li><b>Short Paper: Device- and Locality-Specific Fingerprinting of Shared NISQ Quantum Computers.</b> A. Mi, S. Deng, J. Szefer. HASP, 2021. arXiv:2202.12731. <i>(T6.1 evidence.)</i></li>
       <li><b>Quantum Computer Fingerprinting using Error Syndromes.</b> V. Mutolo et al. arXiv:2506.16614, 2025. <i>(Supporting for T6.1: a defensive backend-verification study on five machines that corroborates the fingerprint signal; not an attack paper.)</i></li>
+      <li><b>Coherence Rather Than Error Rate Governs Privacy in Multi-Tenant Quantum Computing.</b> F. Farokhi. arXiv:2609.34411, 2026. <i>(T4.2 supporting evidence; co-tenancy emulated; preprint.)</i></li>
       <li><b>Toward Covert Quantum Computing.</b> E. J. D. Anderson, K. Datta, B. A. Bash. arXiv:2605.14325, 2026. <i>(T6.2 evidence; co-tenancy emulated.)</i></li>
       <li><b>Anticipating Decoder Side-channel Attacks in Fault-tolerant Quantum Computers.</b> S. Shukla, D. E. Browne, S. Nishio. arXiv:2607.12174, 2026. <i>(T5.7 evidence; preprint; simulation only.)</i></li>
       <li><b>Fooling the Decoder: An Adversarial Attack on Quantum Error Correction.</b> J. Lenssen, A. Paler. arXiv:2504.19651, 2025.</li>
@@ -236,7 +237,7 @@ const TACTICS = [
   ]},
   { id:"T4", name:"Cross-Tenant / Co-Tenancy", techs:[
     ["T4.1","Cross-tenant crosstalk corruption",["Sim"],"A co-resident tenant corrupts a victim tenant's computation."],
-    ["T4.2","Tenant state-residue / isolation break",["Sim"],"Victim state leaks to a co-resident or subsequent tenant."],
+    ["T4.2","Tenant state-residue / isolation break",["Sim"],"Victim state leaks to a co-resident or subsequent tenant. Co-resident branch measured on hardware with emulated co-tenancy: an idle probe qubit reads a neighbouring idle qubit's 0/1 state through residual always-on coupling (arXiv:2609.34411)."],
     ["T4.3","Temporal-tenant state-remanence / calibration degradation",["Theo"],"On time-sliced tenancy, an aggressor leaves residual excitations, cryo-stage heating, or detuning drift that degrades the next tenant's gate fidelity — no simultaneous co-residency needed."],
   ]},
   { id:"T5", name:"Covert Channels & Information Leakage", techs:[
