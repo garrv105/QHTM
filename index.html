@@ -193,6 +193,8 @@
       <li><b>Fooling the Decoder: An Adversarial Attack on Quantum Error Correction.</b> J. Lenssen, A. Paler. arXiv:2504.19651, 2025.</li>
       <li><b>Fault Injection Attacks on Machine Learning-based Quantum Computer Readout Error Correction.</b> A. Etim, J. Szefer. arXiv:2512.20077, 2025.</li>
       <li><b>MITRE ATT&CK: Design and Philosophy.</b> B. Strom et al. The MITRE Corporation, 2020.</li>
+      <li><b>Exploration of Power Side-Channel Vulnerabilities in Quantum Computer Controllers.</b> C. Xu, F. Erata, J. Szefer. ACM CCS, 2023. arXiv:2304.03315. <i>(T5.5 evidence; power traces computed from pulse data.)</i></li>
+      <li><b>Quantum Circuit Reconstruction from Power Side-Channel Attacks on Quantum Computer Controllers.</b> F. Erata, C. Xu, R. Piskac, J. Szefer. IACR TCHES 2024(2). doi:10.46586/tches.v2024.i2.735-768. arXiv:2401.15869. <i>(T5.5 evidence; power-trace collection simulated.)</i></li>
     </ul>
   </section>
 
@@ -245,7 +247,7 @@ const TACTICS = [
     ["T5.2","Cross-tenant covert channel",["Sim"],"The same primitive operated across tenants on shared hardware."],
     ["T5.3","Control-flow / dynamic-circuit side channel",["Supp"],"Conditional execution leaks data via observable control flow."],
     ["T5.4","Decoder-timing / passive side channel",["Sim"],"An observer who sees only how long the decoder takes on each shot can infer properties of the protected computation and its hardware: the code distance, an estimate of the logical error rate, and enough to distinguish among the three devices tested. Shown for repetition-code memory experiments by timing two standard decoders offline on syndrome data recorded from three production superconducting processors (preprint, arXiv:2609.12145). How an attacker would obtain the timing on a real system is not demonstrated, and no recovery of circuit contents or logical data is shown. See also T6.1."],
-    ["T5.5","Power side channel",["HW"],"Device power traces classify or recover the running circuit."],
+    ["T5.5","Power side channel",["Sim"],"Power traces from the control electronics classify or recover the running circuit. Shown with traces computed from real control-pulse data, not measured on a controller (arXiv:2304.03315; arXiv:2401.15869). Needs physical access. Not yet independently reviewed (governance §3)."],
     ["T5.6","Partial-code logical-state eavesdropping",["Sim"],"An observer holding the data-qubit readout of only a region of an error-correcting code — one module of a partitioned decoder, or one shared readout line — infers the protected logical value when that region contains a representative of the logical operator. Syndrome data alone does not leak it."],
     ["T5.7","Decoder-side gate / circuit inference",["Sim"],"An untrusted or passively compromised decoder infers which logical operations, and in aggregate which circuit, a victim is running, from gate-dependent patterns in the syndrome stream it decodes. Computation identity at the decoder, as distinct from the logical value in T5.6. Shown in simulation only."],
   ]},
